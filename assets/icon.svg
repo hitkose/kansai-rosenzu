@@ -1,0 +1,4 @@
+<!-- ホーム画面アイコンの元データ（23区版の A「23」バッジと同じ作り）。文字は Zen Kaku Gothic New (900)。九州版と同じ1行 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><rect width="512" height="512" fill="#151a16"/>
+<text x="256" y="292" text-anchor="middle" font-family="Zen Kaku Gothic New" font-weight="900" font-size="150" fill="#fff" letter-spacing="-2">関西</text>
+<g stroke-width="22" stroke-linecap="round"><path d="M136 360H196" stroke="#0072BC"/><path d="M226 360H286" stroke="#F0503C"/><path d="M316 360H376" stroke="#E60012"/></g></svg>
